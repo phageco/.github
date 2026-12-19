@@ -2,12 +2,8 @@
 
 PHAGE takes science from the lab to the market. Our Datum Atlas practice helps health systems and life science enterprises choose, adopt and govern new technology, especially AI, and the real world data that work generates feeds our therapeutic repurposing pipeline.
 
-Most of our repositories are private because they hold client work or licensed data. The ones below are open.
+Our repositories are private. They hold client work and licensed data, and we keep them that way.
 
-- `one-pager-template` (coming soon): shared layout and a build script that renders HTML into edge-to-edge PDFs and flags overflow
-- `attendee-matcher` (coming soon): matches event attendee lists to an existing contact file
-- `industry-tagger` (coming soon): classifies healthcare and life science organizations by type
-
-Write-ups of our private builds: [karlo-svg/portfolio](https://github.com/karlo-svg/portfolio)
+To see what we build, read the case studies in [karlo-svg/portfolio](https://github.com/karlo-svg/portfolio). Each one covers the problem, who it's for and how it's built, with screenshots on synthetic or demo data.
 
 [phageco.com](https://phageco.com)
